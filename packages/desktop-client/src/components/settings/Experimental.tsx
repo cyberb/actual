@@ -296,12 +296,12 @@ export function ExperimentalFeatures() {
       )}
       {isUsingServer && (
         <FeatureToggle flag="stripeBankSync">
-          <Trans>Stripe balance sync</Trans>
+          <Trans>Stripe bank sync</Trans>
         </FeatureToggle>
       )}
       {isUsingServer && (
         <FeatureToggle flag="paypalBankSync">
-          <Trans>PayPal balance sync</Trans>
+          <Trans>PayPal bank sync</Trans>
         </FeatureToggle>
       )}
       {showServerPrefs && (

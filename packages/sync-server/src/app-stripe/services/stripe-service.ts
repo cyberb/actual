@@ -20,7 +20,7 @@ const REQUEST_TIMEOUT_MS = 30_000;
 const PAGE_SIZE = 100;
 const ACCOUNT_PREFIX = 'stripe-';
 const INSTITUTION = 'Stripe';
-const PAYOUT_PAYEE = 'Barclays payout';
+const PAYOUT_PAYEE = 'Stripe payout';
 
 function getKey(): string {
   const key = secretsService.get(SecretName.stripe_key);
