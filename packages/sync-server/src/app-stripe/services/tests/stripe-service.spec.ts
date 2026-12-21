@@ -89,7 +89,7 @@ describe('stripeService', () => {
         type: 'payout',
       });
 
-      expect(payout.payeeName).toBe('Barclays payout');
+      expect(payout.payeeName).toBe('Stripe payout');
       expect(payout.transactionAmount.amount).toBe('-4.60');
     });
 
