@@ -84,6 +84,8 @@ function api(transactions: unknown[]) {
 
 describe('PayPal app', () => {
   beforeEach(() => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-11-15T00:00:00Z'));
     store.clear();
     store.set('paypal_clientId', 'client-id');
     store.set('paypal_clientSecret', 'client-secret');
@@ -91,6 +93,7 @@ describe('PayPal app', () => {
 
   afterEach(() => {
     mockFetch.mockReset();
+    vi.useRealTimers();
   });
 
   it('reports configuration status', async () => {
